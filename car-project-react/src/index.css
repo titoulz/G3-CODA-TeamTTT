@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turismo-navy: #1e3a8a;
+  --color-turismo-gold: #d4af37;
+  --color-turismo-light: #f8f9fa;
+  --color-turismo-dark: #0f172a;
+  --font-sans: 'Outfit', sans-serif;
+}
+
+/* Custom styles */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+.dark .glass-effect {
+  background: rgba(15, 23, 42, 0.95);
+}
+
+.hero-gradient {
+  background: linear-gradient(to right, rgba(30, 58, 138, 0.9), rgba(30, 58, 138, 0.4));
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
