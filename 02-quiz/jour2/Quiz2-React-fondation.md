@@ -12,7 +12,7 @@ Un composant React doit toujours :
 - C. Être placé dans le dossier `components`  
 - D. S’appeler avec une balise comme `<MonComposant />`
 
-**Réponses attendues :** 
+**Réponses attendues :** A, B, D
 
 ---
 
@@ -24,7 +24,7 @@ Que représente JSX ?
 - C. Du HTML dans un fichier JavaScript  
 - D. Une syntaxe qui permet d’utiliser du JS entre `{}`
 
-**Réponses attendues :** 
+**Réponses attendues :** B, D
 
 ---
 
@@ -36,7 +36,7 @@ Quel est le rôle principal des *props* ?
 - C. Personnaliser un composant  
 - D. Forcer le rendu d’un composant
 
-**Réponses attendues :**
+**Réponses attendues :** A, C
 
 ---
 
@@ -55,7 +55,7 @@ Que représente `{children}` dans un composant Layout ?
 - C. Un Hook React  
 - D. Le state global de l’application
 
-**Réponse attendue :** 
+**Réponse attendue :** B
 
 ---
 
@@ -67,7 +67,8 @@ Quelle méthode permet d’afficher une liste d’éléments en React ?
 - C. `.loop()`  
 - D. `.filter()`
 
-**Réponse attendue :** 
+**Réponse attendue :** B
+
 ---
 
 ## 🧩 Question 7  
@@ -78,7 +79,8 @@ Pourquoi découper une maquette en composants réutilisables ?
 - C. Pour faciliter la maintenance  
 - D. Pour styliser plus facilement
 
-**Réponses attendues :** 
+**Réponses attendues :** A, B, C, D
+
 ---
 
 ## 🧩 Question 8  
@@ -89,7 +91,7 @@ Dans React, le flux de données par défaut est :
 - C. Enfant → Parent  
 - D. Circulaire
 
-**Réponse attendue :**
+**Réponse attendue :** B
 
 ---
 
@@ -101,7 +103,7 @@ Quelle structure d’arborescence est considérée comme une bonne pratique ?
 - C. Mélanger HTML et composants dans plusieurs fichiers  
 - D. Ne créer des fichiers que pour le style
 
-**Réponse attendue :** 
+**Réponse attendue :** B
 
 ---
 
@@ -113,4 +115,7 @@ function Title({ text }) {
   return <h1>{text}</h1>;
 }
 
-<Title text="Hello React" />```
+<Title text="Hello React" />
+```
+
+**Réponse attendue :** `<h1>Hello React</h1>`
